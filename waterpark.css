@@ -1,0 +1,119 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+
+.menu_icons li{
+    height:40px;
+    width:40px;
+/*    float:left;*/
+    border-radius:50%;
+    background-color: white;
+    color:green;
+    display: inline-block;
+    font-size:20px;
+    text-align: center !important;
+    margin-top:10px;
+    margin-left:10px;
+}
+
+.menu_icons li i{
+    margin-top:10px;
+}
+
+.nav-link{
+    color:green !important;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.footer ul li{
+    margin-top: 10px;
+}
+.footer  ul li i{
+
+    
+}
+.footerpart{
+    height: 1px;
+    width: 100%;
+    background-color: black;
+    margin-top: -15px;
+}
+.footerpart a{
+    margin-top:40px;
+}
+
+       .about1{
+        height:500px;
+        width:100%;
+        float:left;
+        background-size:100% 100%;
+        background-image: url('https://thumbs.dreamstime.com/b/dark-green-mysterious-spring-natural-background-white-flowers-outdoor-nature-soft-focus-partially-blurred-image-dark-green-139851490.jpg');
+       }
+
+    .about1 h1{
+        text-align: center;
+        margin-top:4%;
+        font-weight: bold;
+        font-size:450%;
+        color:white;
+    }
+
+
+ .about1 p{
+        text-align: center;
+        margin-top:4%;
+        font-weight: bold;
+        font-size:250%;
+        color:white;
+    }
+
+
+.about2 img{
+    height: 180px;
+    width: 45%;
+    float: left;
+    margin-left: 5%;
+    margin-top: 12%;
+    border-radius: 20px;
+/*  border: 2px 2px black;*/
+
+}
+
+.about2 img{
+    height: 180px;
+    width: 45%;
+    float: left;
+    margin-left: 5%;
+    margin-top:8%;
+
+}
+
+.card-body{
+    margin-top:2%;
+    margin-left:6%;
+}
+
+.card-foot{
+    height:1px;
+    width:25rem;
+    float: left;
+    margin-left:-13%;
+    margin-top:5%;
+    background-color:#848785;
+}
+
+.card{
+    float: left;
+}
+
+.card-body{
+    float: left;
+}
